@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local uploads and assets
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Environment files (sensitive credentials)
+.env
+server/.env
+client/.env
+
+# Production builds
+client/dist/
+
+# Editor / System configurations
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.agents/
